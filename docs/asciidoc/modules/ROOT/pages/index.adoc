@@ -11,22 +11,22 @@ The invisible architecture of electromagnetic waves.
 |===
 |Area |Topics
 
-|**xref:amateur/index.adoc[Amateur Radio]**
+|**Amateur Radio**
 |Licensing, bands, modes, digital, emergency comms
 
-|**xref:rf-theory/index.adoc[RF Theory]**
+|**RF Theory**
 |EM waves, antennas, transmission lines, propagation, modulation
 
-|**xref:ionosphere/index.adoc[Ionospheric Science]**
+|**Ionospheric Science**
 |Layers, HF propagation, solar activity, space weather
 
-|**xref:equipment/index.adoc[Equipment]**
+|**Equipment**
 |Transceivers, antennas, SDR, test equipment
 
-|**xref:operating/index.adoc[Operating]**
+|**Operating**
 |DX, contesting, satellites, EME
 
-|**xref:projects/index.adoc[Projects]**
+|**Projects**
 |Antenna builds, homebrew equipment
 |===
 
@@ -95,6 +95,6 @@ HF radio depends on the ionosphere — layers of ionized atmosphere that refract
 
 == Related
 
-* xref:mathematics::applied/signal-processing.adoc[Signal Processing] — RF mathematics
+* xref:mathematics::index.adoc[Mathematics] — RF mathematics
 * xref:navigation::index.adoc[Navigation] — Radio navigation systems
 * xref:security::index.adoc[Security] — RF security considerations
