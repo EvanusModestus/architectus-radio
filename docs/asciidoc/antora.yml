@@ -1,0 +1,39 @@
+name: radio
+title: Radio
+version: '2026'
+start_page: ROOT:index.adoc
+nav:
+  - modules/ROOT/nav.adoc
+
+asciidoc:
+  attributes:
+    doc-id: ARCHITECTUS-RADIO
+    revdate: '2026-02-17'
+    author: Architectus
+    icons: font
+    source-highlighter: highlight.js
+    experimental: ''
+
+    # Bands
+    band-hf: HF (3-30 MHz)
+    band-vhf: VHF (30-300 MHz)
+    band-uhf: UHF (300-3000 MHz)
+    band-shf: SHF (3-30 GHz)
+
+    # Modes
+    mode-cw: CW (Morse Code)
+    mode-ssb: SSB (Single Sideband)
+    mode-fm: FM
+    mode-am: AM
+    mode-digital: Digital (FT8, JS8Call, RTTY)
+
+    # License classes (US)
+    license-tech: Technician
+    license-general: General
+    license-extra: Amateur Extra
+
+    # Ionosphere layers
+    iono-d: D Layer
+    iono-e: E Layer
+    iono-f1: F1 Layer
+    iono-f2: F2 Layer

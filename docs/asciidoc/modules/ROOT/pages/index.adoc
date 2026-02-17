@@ -1,0 +1,100 @@
+= Radio
+:description: Amateur radio, RF theory, and ionospheric science
+:navtitle: Radio
+
+[.lead]
+The invisible architecture of electromagnetic waves.
+
+== Core Areas
+
+[cols="1,2"]
+|===
+|Area |Topics
+
+|**xref:amateur/index.adoc[Amateur Radio]**
+|Licensing, bands, modes, digital, emergency comms
+
+|**xref:rf-theory/index.adoc[RF Theory]**
+|EM waves, antennas, transmission lines, propagation, modulation
+
+|**xref:ionosphere/index.adoc[Ionospheric Science]**
+|Layers, HF propagation, solar activity, space weather
+
+|**xref:equipment/index.adoc[Equipment]**
+|Transceivers, antennas, SDR, test equipment
+
+|**xref:operating/index.adoc[Operating]**
+|DX, contesting, satellites, EME
+
+|**xref:projects/index.adoc[Projects]**
+|Antenna builds, homebrew equipment
+|===
+
+== Why Amateur Radio?
+
+Amateur radio combines:
+
+* **Science** — RF theory, propagation, ionospheric physics
+* **Engineering** — antenna design, equipment building
+* **Service** — emergency communications, public service
+* **Adventure** — DX contacts, rare stations, propagation hunting
+* **Community** — global fellowship of operators
+
+== The Ionosphere
+
+HF radio depends on the ionosphere — layers of ionized atmosphere that refract radio waves back to Earth:
+
+[source]
+----
+                    ┌─────────────────────────────────────┐
+  300+ km ────────►│           F2 Layer                  │ ← Primary HF reflection
+                    ├─────────────────────────────────────┤
+  200 km ─────────►│           F1 Layer                  │ ← Daytime only
+                    ├─────────────────────────────────────┤
+  100 km ─────────►│           E Layer                   │ ← Sporadic E
+                    ├─────────────────────────────────────┤
+   60 km ─────────►│           D Layer                   │ ← Absorbs, daytime only
+                    └─────────────────────────────────────┘
+                                    │
+                    ┌───────────────▼───────────────┐
+                    │         Earth Surface          │
+                    │     TX ═══════════════ RX      │
+                    └────────────────────────────────┘
+----
+
+== Bands & Propagation
+
+[cols="1,1,2"]
+|===
+|Band |Frequency |Propagation Characteristics
+
+|160m
+|1.8 MHz
+|Ground wave, night skywave
+
+|80m
+|3.5 MHz
+|Regional night, some DX
+
+|40m
+|7 MHz
+|Reliable day/night, excellent DX
+
+|20m
+|14 MHz
+|Primary DX band, daytime
+
+|15m
+|21 MHz
+|Daytime, solar cycle dependent
+
+|10m
+|28 MHz
+|Sporadic E, F2 at solar max
+|===
+
+== Related
+
+* xref:mathematics::applied/signal-processing.adoc[Signal Processing] — RF mathematics
+* xref:navigation::index.adoc[Navigation] — Radio navigation systems
+* xref:security::index.adoc[Security] — RF security considerations
